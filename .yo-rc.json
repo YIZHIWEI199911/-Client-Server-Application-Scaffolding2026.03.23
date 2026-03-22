@@ -1,0 +1,32 @@
+{
+  "generator-jhipster": {
+    "applicationType": "monolith",
+    "authenticationType": "jwt",
+    "baseName": "yizhiwei",
+    "buildTool": "maven",
+    "cacheProvider": null,
+    "clientFramework": "react",
+    "clientTestFrameworks": [],
+    "clientTheme": "none",
+    "creationTimestamp": 1774187695526,
+    "databaseType": "sql",
+    "devDatabaseType": "postgresql",
+    "enableHibernateCache": null,
+    "enableTranslation": false,
+    "entities": [],
+    "feignClient": null,
+    "jhipsterVersion": "9.0.0",
+    "jwtSecretKey": "NDBmYzY2MDA5MDBlY2ZhMDZjOTAzNjkzMDkyZGZlODhjODRhNDM3ZTNhZjkxMjRhMGNjOGM0MjM2OTk4ZGVjM2E5NTQ3NDBjZTliOGM0YjlkNjAxMTJkMDFlNGM4ZTliY2I3MWMwNjI2ZjM0MmIyMGEyNzMyY2IwOGFiNTlhYzY=",
+    "microfrontend": null,
+    "microfrontends": [],
+    "nativeLanguage": "zh-cn",
+    "packageName": "yi",
+    "prodDatabaseType": "postgresql",
+    "reactive": true,
+    "serverPort": null,
+    "serviceDiscoveryType": null,
+    "syncUserWithIdp": null,
+    "testFrameworks": [],
+    "withAdminUi": true
+  }
+}
